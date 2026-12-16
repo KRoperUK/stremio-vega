@@ -1,0 +1,9 @@
+# Build context is the repo root (see deploy/docker-compose.yml). Only the
+# app, server and deploy dirs go in; everything else at the root (docs,
+# probe scripts, the sibling app trees' leftovers) stays out.
+*
+!app/
+!server/
+!deploy/
+app/node_modules/
+server/node_modules/
